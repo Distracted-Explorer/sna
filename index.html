@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raj Singh - Temporal Graph</title>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+            color: #fff;
+            overflow-x: hidden;
+        }
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            padding: 20px;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/><circle cx="20" cy="30" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="80" cy="70" r="1.5" fill="rgba(255,255,255,0.1)"/><line x1="50" y1="50" x2="20" y2="30" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/><line x1="50" y1="50" x2="80" y2="70" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></svg>') repeat;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        h1 {
+            font-size: 3.5em;
+            margin: 0 0 10px 0;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+            animation: fadeInUp 1s ease-out;
+        }
+        .subtitle {
+            font-size: 1.5em;
+            margin: 0 0 20px 0;
+            font-weight: 300;
+            opacity: 0.9;
+            animation: fadeInUp 1.2s ease-out;
+        }
+        .description {
+            font-size: 1.2em;
+            max-width: 800px;
+            margin: 0 0 40px 0;
+            line-height: 1.6;
+            opacity: 0.8;
+            animation: fadeInUp 1.4s ease-out;
+        }
+        .buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            animation: fadeInUp 1.6s ease-out;
+        }
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            color: #fff;
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+            font-weight: 500;
+        }
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 107, 107, 0.6);
+        }
+        .button.secondary {
+            background: linear-gradient(45deg, #4ecdc4, #44a08d);
+        }
+        .button.secondary:hover {
+            box-shadow: 0 8px 25px rgba(78, 205, 196, 0.6);
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+            .subtitle {
+                font-size: 1.2em;
+            }
+            .description {
+                font-size: 1em;
+            }
+            .buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <h1>Raj Singh</h1>
+        <div class="subtitle">SNA Presentation | Roll Number: 205124075</div>
+        <div class="description">
+            A temporal graph is a type of network where connections between nodes change over time. Unlike static graphs, which represent relationships as fixed, temporal graphs capture the dynamic nature of real-world interactions—such as friendships forming and fading, communication events, or movements in a transportation network. Each edge in a temporal graph is associated with a timestamp or a time interval indicating when the connection exists. This allows researchers to analyze how the structure and behavior of the network evolve, identify time-dependent patterns, and study processes like information spread, influence, or community evolution. Temporal graphs are widely used in social network analysis, biology, transportation, and cybersecurity to model and understand time-varying systems.    
+        </div>
+        <div class="buttons">
+            <a href="https://docs.google.com/presentation/d/1WBxQ-cnlghae897dpiWP0iZA4fAT-dqV/edit?usp=sharing&ouid=105610058070744620140&rtpof=true&sd=true" class="button" target="_blank">View the PPT</a>
+            <a href="https://colab.research.google.com/drive/14gdb0sYafDY_kSmdNhU8LWR91rY-StZV?usp=sharing" class="button secondary" target="_blank">See the Demo of the Code</a>
+        </div>
+    </section>
+</body>
+</html>
